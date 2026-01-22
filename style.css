@@ -1,0 +1,85 @@
+* {
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  margin: 0;
+  background: #f5f7fa;
+}
+
+.header {
+  background: #0a3d62;
+  color: white;
+  padding: 20px;
+  text-align: center;
+}
+
+.hero {
+  padding: 20px;
+  text-align: center;
+}
+
+.btn {
+  display: inline-block;
+  background: #1e90ff;
+  color: white;
+  padding: 12px 20px;
+  border-radius: 6px;
+  text-decoration: none;
+  margin-top: 15px;
+}
+
+.features {
+  padding: 20px;
+}
+
+.feature {
+  background: white;
+  padding: 15px;
+  border-radius: 8px;
+  margin-bottom: 10px;
+}
+
+/* Form */
+.form {
+  padding: 20px;
+}
+
+.form label {
+  display: block;
+  margin-top: 15px;
+  font-weight: bold;
+}
+
+.form input,
+.form select,
+.form textarea {
+  width: 100%;
+  padding: 10px;
+  margin-top: 5px;
+}
+
+/* Dashboard */
+.cards {
+  padding: 20px;
+}
+
+.status {
+  padding: 15px;
+  color: white;
+  border-radius: 8px;
+  margin-bottom: 10px;
+}
+
+.approved { background: #2ecc71; }
+.pending { background: #f39c12; }
+.rejected { background: #e74c3c; }
+
+/* Desktop Enhancement */
+@media (min-width: 768px) {
+  .features {
+    display: flex;
+    gap: 15px;
+  }
+}

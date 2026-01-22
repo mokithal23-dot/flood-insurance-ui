@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Submit Claim</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="header">
+  <h1>Submit Claim</h1>
+</header>
+
+<form class="form">
+  <label>Name</label>
+  <input type="text" placeholder="Farmer Name" required>
+
+  <label>Mobile Number</label>
+  <input type="tel" placeholder="10-digit number" required>
+
+  <label>Detected Location</label>
+  <input type="text" id="location" disabled>
+
+  <label>Damage Type</label>
+  <select>
+    <option>Crop Damage</option>
+    <option>Land Damage</option>
+    <option>Equipment Damage</option>
+  </select>
+
+  <label>Description</label>
+  <textarea placeholder="Describe the damage"></textarea>
+
+  <button class="btn">Submit Claim</button>
+</form>
+
+<script src="script.js"></script>
+</body>
+</html>
